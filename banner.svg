@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f2027"/>
+      <stop offset="0.5" stop-color="#203a43"/>
+      <stop offset="1" stop-color="#2c5364"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#g)"/>
+  <circle cx="1050" cy="60" r="120" fill="#36bcf7" opacity="0.18"/>
+  <circle cx="120" cy="260" r="140" fill="#36bcf7" opacity="0.14"/>
+  <text x="600" y="140" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="84" font-weight="bold" fill="#ffffff" letter-spacing="8">KIRAN</text>
+  <text x="600" y="195" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="26" fill="#bfe9ff">Student • AI &amp; Automation Explorer • Web Builder</text>
+  <path d="M0,255 C200,215 400,290 600,255 C800,220 1000,290 1200,250 L1200,300 L0,300 Z" fill="#ffffff" opacity="0.12"/>
+</svg>
