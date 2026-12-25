@@ -3,8 +3,8 @@
 <p align="center"><b>Hi 👋 I'm Kiran — Exploring AI &amp; Automation 🤖 • Building interactive web experiences 🌐 • Learning in public 🚀</b></p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Kiran6123&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Kiran6123?label=Followers&style=social" alt="GitHub followers" />
+  <img src="https://komarev.com/ghpvc/?username=futuristickid&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/futuristickid?label=Followers&style=social" alt="GitHub followers" />
 </p>
 
 ---
@@ -45,8 +45,8 @@
       <h3 align="center">💍 Happy-new-year-my-love</h3>
       <p align="center">An animated, interactive surprise webpage with a tap-to-reveal experience, countdown, hearts, fireworks and custom voice.</p>
       <p align="center">
-        <a href="https://github.com/Kiran6123/Happy-new-year-my-love"><img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View code" /></a>
-        <a href="https://kiran6123.github.io/Happy-new-year-my-love/"><img src="https://img.shields.io/badge/Live%20Demo-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo" /></a>
+        <a href="https://github.com/futuristickid/Happy-new-year-my-love"><img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View code" /></a>
+        <a href="https://futuristickid.github.io/Happy-new-year-my-love/"><img src="https://img.shields.io/badge/Live%20Demo-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo" /></a>
       </p>
     </td>
     <td width="50%">
@@ -64,12 +64,12 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Kiran6123&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kiran6123&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=futuristickid&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=futuristickid&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kiran6123&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=futuristickid&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
