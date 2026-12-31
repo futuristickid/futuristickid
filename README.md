@@ -87,3 +87,17 @@
 </p>
 
 
+
+---
+
+## 🤝 Connect with Me
+
+<p align="center">
+  <a href="https://www.instagram.com/ll_madhu.kiran_ll/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-@ll__madhu.kiran__ll-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram: @ll_madhu.kiran_ll" />
+  </a>
+</p>
+
+<p align="center">
+  📸 Follow my journey on Instagram — <a href="https://www.instagram.com/ll_madhu.kiran_ll/"><b>@ll_madhu.kiran_ll</b></a>
+</p>
