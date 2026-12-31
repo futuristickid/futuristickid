@@ -101,3 +101,13 @@
 <p align="center">
   📸 Follow my journey on Instagram — <a href="https://www.instagram.com/ll_madhu.kiran_ll/"><b>@ll_madhu.kiran_ll</b></a>
 </p>
+
+<p align="center">
+  <a href="https://wa.me/916301564929" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-%2B91_63015_64929-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp: +91 63015 64929" />
+  </a>
+</p>
+
+<p align="center">
+  💬 Chat with me on WhatsApp — <a href="https://wa.me/916301564929"><b>+91 63015 64929</b></a>
+</p>
