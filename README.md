@@ -111,3 +111,13 @@
 <p align="center">
   💬 Chat with me on WhatsApp — <a href="https://wa.me/916301564929"><b>+91 63015 64929</b></a>
 </p>
+
+<p align="center">
+  <a href="mailto:kirankumarnaikm00@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-kirankumarnaikm00%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail: kirankumarnaikm00@gmail.com" />
+  </a>
+</p>
+
+<p align="center">
+  ✉️ Reach me at <a href="mailto:kirankumarnaikm00@gmail.com"><b>kirankumarnaikm00@gmail.com</b></a>
+</p>
